@@ -22,6 +22,7 @@ svg{width:100%;height:auto;fill:var(--mut);font-size:12px}
 <h1>Dashboard BI Harga Minyak Dunia</h1>
 <p>Harga spot Brent dan WTI, US$ per barel, belum disesuaikan inflasi.</p>
 <p id="st" role="status"></p>
+<img src="alur.svg" width="640" height="140" style="display:block;width:100%;height:auto;margin-bottom:16px" alt="Alur dashboard: data harga dari EIA, pilih periode, lihat tren pada grafik, lalu rencanakan anggaran">
 <label>Periode data <select id="fq"><option value="daily">Harian</option><option value="weekly">Mingguan</option><option value="monthly" selected>Bulanan</option><option value="year">Tahunan</option></select></label><label>Dari <select id="y1"></select></label><label>Sampai <select id="y2"></select></label><button id="dl">Unduh CSV</button>
 <div class="k" id="kpi"></div>
 <section><h2>Tren harga <span style="color:var(--a)">■ Brent</span> <span style="color:var(--b)">■ WTI</span></h2><svg id="line" viewBox="0 0 600 260"></svg></section>
